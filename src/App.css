@@ -1,0 +1,79 @@
+/* App.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  color: #333;
+}
+
+/* Contenedor principal */
+.App {
+  background: #fff;
+  width: 100%;
+  max-width: 700px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Título */
+.App h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Lista */
+.App ul {
+  list-style: none;
+  margin-top: 20px;
+  text-align: left;
+}
+
+/* Items */
+.App li {
+  background: #f8f9fa;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+/* Hover */
+.App li:hover {
+  transform: scale(1.02);
+  background: #e9ecef;
+}
+
+/* Estado de carga y error */
+.App p {
+  margin-top: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.App p:nth-child(1) {
+  color: #007bff; /* loading */
+}
+
+.App p:nth-child(2) {
+  color: #dc3545; /* error */
+}
