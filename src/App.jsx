@@ -1,14 +1,15 @@
 import React from 'react'
 import { useFetch } from './useFetch'
 import './App.css'
-import Navbar from './components/navbar'
+
+
 
 function App() {
   const { data, loading, error } = useFetch('https://jsonplaceholder.typicode.com/users')
 
   return (
     <div className="App">
-      <Navbar />
+    
       <div style={{ marginTop: '60px', padding: '20px' }}>
         <h1>Bienvenido a Mi App</h1>
         <p>Esta es una demostración del componente navbar con sidebar y funcionalidad de login.</p>
@@ -19,7 +20,7 @@ function App() {
           <div>
             <h2>Usuarios de ejemplo:</h2>
             <ul>
-              {data.slice(0, 5).map(user => (
+              {data.slice(0, 10).map(user => (
                 <li key={user.id}>{user.name} - {user.email}</li>
               ))}
             </ul>
